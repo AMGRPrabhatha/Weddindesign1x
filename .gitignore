@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.qa/
+.env*
+*.tsbuildinfo
+references/
+*.mp4
+*.MP4
+.DS_Store
+
+# Licensed, silent project asset (source reference MP4s remain ignored).
+!public/assets/wedding-royal-walk.mp4
+
+# Local-only verification and recovery materials
+QA.md
+MERGE-MANIFEST.md
+*.zip
